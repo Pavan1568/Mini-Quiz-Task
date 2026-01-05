@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Quiz Portal</title>
+
+    <link rel="stylesheet" href="quiz.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="quiz.js"></script>
+</head>
+
+<body>
+
+<!-- PAGE 1 : NAME -->
+<div class="box" id="namePage">
+    <h2>Enter Your Name</h2>
+    <input type="text" id="username" placeholder="Your Name">
+    <button id="startBtn">Next</button>
+</div>
+
+<!-- PAGE 2 : INSTRUCTIONS -->
+<div class="box hidden" id="instructionPage">
+    <h2>Instructions</h2>
+    <ul>
+        <li>Total Questions: 5</li>
+        <li>Each question has 1 minute</li>
+        <li>Total quiz time is 10 minutes</li>
+        <li>Quiz auto-submits on time up</li>
+    </ul>
+    <button id="beginQuiz">Start Quiz</button>
+</div>
+
+<!-- PAGE 3 : QUIZ -->
+<div class="box hidden" id="quizPage">
+
+    <div class="timer">
+        <span>Question Time: <span id="qTime">60</span>s</span>
+        <span>Total Time: <span id="tTime">600</span>s</span>
+    </div>
+
+    <div id="progress"></div>
+    <div id="question"></div>
+
+    <div class="options">
+        <div><input type="radio" name="option" value="0"> <span id="opt0"></span></div>
+        <div><input type="radio" name="option" value="1"> <span id="opt1"></span></div>
+        <div><input type="radio" name="option" value="2"> <span id="opt2"></span></div>
+        <div><input type="radio" name="option" value="3"> <span id="opt3"></span></div>
+    </div>
+
+    <button id="nextBtn">Next</button>
+</div>
+
+</body>
+</html>
